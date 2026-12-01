@@ -2,17 +2,15 @@
 
 Rời Grand Isle vô New Orleans, vòng vòng tìm chỗ đậu xe ở French Quarter rồi ghé Café du Monde ăn beignet, uống cà phê. Đi dạo, chụp hình, ăn ở Pêche rồi theo tour ngắm nhà ở Garden District. Về The Roosevelt nhận phòng, Han nhảy vài nhịp cho vui trước bữa tối ở Compère Lapin. Câu chuyện xuyên tập: đi chơi xen với ăn ngon, đi bộ chưa đủ thì về phòng nhảy tiếp.
 
-### Mở tập · Hook bằng hình
 
-**Chọn: beignet → cá nướng → Han nhảy.** Ba cảnh đúng thời lượng intro trong SPEC, không thêm cảnh tựa riêng. Hai cảnh đồ ăn dẫn tới động tác nhảy bất ngờ; đoạn nhảy đầy đủ nằm ở phần khách sạn. **Han không nói trong intro.** Lời mở bắt đầu trên bản đồ, nhá nhẹ chuyện đi ăn để nối với câu đùa cuối tập.
 
 #### Intro · Ăn rồi đi bộ, đi bộ rồi ăn tiếp
 
-- **0:00:00–0:01:00 · 1 giây** — Cận beignet phủ đường ở Café du Monde. **Han không nói.**
+- **0:00:00–0:01:00 · 1 giây**
 
-- **0:01:00–0:02:00 · 1 giây** — Cá nướng ở Pêche. Cắt theo nhịp nhạc, không thêm lời.
+- **0:01:00–0:02:00 · 1 giây**
 
-- **0:02:00–0:02:23 · 0,38 giây** — Một động tác vui trong clip Han nhảy ở khách sạn. Dùng lại cảnh có sẵn để nhá trước điểm hài; không thêm thời lượng.
+- **0:02:00–0:02:23 · 0,38 giây**
 
 #### Bản đồ · Grand Isle → New Orleans
 
